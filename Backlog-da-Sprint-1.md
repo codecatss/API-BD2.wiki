@@ -1,7 +1,7 @@
 ## 🎯 Objetivos da Sprint
 
 Os requisitos entregues nesta sprint são:
-* Levantamento de requisitos
+* Fluxo funcional
 * Protótipo (Figma)
 * Modelo BD
 
