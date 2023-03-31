@@ -6,7 +6,8 @@ Os requisitos entregues nesta sprint são:
 * Modelo BD
 
 ## ✔️ Entregas
-* [Fluxo Funcional](https://www.figma.com/community/file/1223284617048557184)
+* [Fluxo Funcional + Protótipo (Figma)](https://www.figma.com/community/file/1223284617048557184)
+* [Modelo BD]
 
 ## 📈 Métricas de desempenho
 
