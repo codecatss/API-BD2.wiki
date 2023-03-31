@@ -1,3 +1,5 @@
+<h1 align="center"> Sprint 1: 13/03/2023 a 02/04/2023</h1>
+
 ## 🎯 Objetivos da Sprint
 
 Os requisitos entregues nesta sprint são:
@@ -7,12 +9,13 @@ Os requisitos entregues nesta sprint são:
 
 ## ✔️ Entregas
 * [Fluxo Funcional + Protótipo (Figma)](https://www.figma.com/community/file/1223284617048557184)
-* [Modelo BD]
+* Modelo BD
 
 ## 📈 Métricas de desempenho
+![Imagem do WhatsApp de 2023-03-30 à(s) 22 04 29](https://user-images.githubusercontent.com/108769169/229241606-0bf3d7a4-8592-4b14-98ba-2ba60ee5d5a1.jpg)
 
 
 ## 💻 Tecnologias utilizadas
 
-![228836686-9338cf6c-6a5c-4cf2-af19-e48656d7f672](https://user-images.githubusercontent.com/111535891/228992727-7c259049-832f-4658-a6a0-a94f96ca982b.gif)
+![Equipe (1)](https://user-images.githubusercontent.com/108769169/229243389-b4cc13c6-4713-4bfc-8ac3-060850ca80cf.gif)
 
