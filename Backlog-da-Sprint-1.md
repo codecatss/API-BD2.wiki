@@ -8,9 +8,9 @@ Os requisitos entregues nesta sprint são:
 * Modelo BD
 
 ## ✔️ Entregas
-* ## [Fluxo Funcional + Protótipo (Figma)](https://www.figma.com/community/file/1223284617048557184)
+* ### [Fluxo Funcional + Protótipo (Figma)](https://www.figma.com/community/file/1223284617048557184)
 
-* ## Modelagem do banco de dados
+* ### Modelagem do banco de dados
 ![229245020-421f8bbc-d7d2-4ed6-ad50-2694613c09d4](https://user-images.githubusercontent.com/108769169/229258502-17394dc1-1a53-41df-afb8-d9572efb45a4.png)
 
 
