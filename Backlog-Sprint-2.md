@@ -4,10 +4,10 @@
 
 Os requisitos entregues nesta sprint são:
 * Sistema de lançamento de horas
-* Sistema de aprovação de horas
 
 ## ✔️ Entregas
--
+* Sistema de lançamento de horas
+
 
 ## 📈 Métricas de desempenho
 -
