@@ -3,9 +3,9 @@
 ## 🎯 Objetivos da Sprint
 
 Os requisitos entregues nesta sprint são:
-* Sistema de aprovação de horas
+* Sistema de apontamento de horas do gestor
+* Sistema de cadastro e gerenciamento
 * Sistema de login
-* Sistema de cadastro
 
 ## ✔️ Entregas
 * 
