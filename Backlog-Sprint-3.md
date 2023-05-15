@@ -8,7 +8,17 @@ Os requisitos entregues nesta sprint são:
 * Sistema de login
 
 ## ✔️ Entregas
-* 
+* Sistema de apontamento de horas do gestor
+
+https://github.com/codecatss/API-BD2/assets/108769169/d2f6bcaf-ede8-4893-8483-417880c57ed4
+
+* Sistema de cadastro e gerenciamento
+
+https://github.com/codecatss/API-BD2/assets/108769169/02f1ad0c-fffb-4037-bf8b-542d1d0001ed
+
+* Sistema de login
+
+https://github.com/codecatss/API-BD2/assets/108769169/ca0da3dd-3f67-40df-a9a1-4cf794087a25
 
 ## 📈 Métricas de desempenho
 -
