@@ -21,7 +21,7 @@ https://github.com/codecatss/API-BD2/assets/108769169/02f1ad0c-fffb-4037-bf8b-54
 https://github.com/codecatss/API-BD2/assets/108769169/ca0da3dd-3f67-40df-a9a1-4cf794087a25
 
 ## 📈 Métricas de desempenho
--
+![burndown](https://github.com/codecatss/API-BD2/assets/108769169/74c0479b-a358-458b-ac0e-9659c6ec71f8)
 
 ## 💻 Tecnologias utilizadas
 
